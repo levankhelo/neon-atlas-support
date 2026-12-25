@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="night" gradientUnits="userSpaceOnUse" x2="0" y2="1024"><stop stop-color="#37205e"/><stop offset="1" stop-color="#100e29"/></linearGradient>
+ <linearGradient id="dusk" x1="0.2" x2="0.5" y2="1">
+  <stop stop-color="#ffe992"/><stop offset=".32" stop-color="#ff9b59"/>
+  <stop offset=".63" stop-color="#ff3c86"/><stop offset="1" stop-color="#d635fa"/>
+ </linearGradient>
+ <clipPath id="pin"><path d="M512 105C717 105 876 262 876 456C876 616 738 750 540 916Q512 940 484 916C286 750 148 616 148 456C148 262 307 105 512 105Z"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#night)"/>
+<g clip-path="url(#pin)">
+ <rect width="1024" height="945" fill="url(#dusk)"/>
+ <path d="M0 577H1024V604H0ZM0 658H1024V695H0ZM0 750H1024V799H0Z" fill="url(#night)"/>
+ <path d="M58 698Q244 703 369 401Q311 409 274 503Q235 369 345 355Q266 311 175 382Q226 238 375 313Q373 255 313 189Q419 211 439 307Q533 191 670 257Q539 272 493 340Q639 312 695 477Q590 392 491 396Q590 465 530 573Q512 458 439 418Q365 670 164 780Z" fill="url(#night)"/>
+</g>
+<path transform="translate(4 -15)" d="M744 162Q752 237 821 246Q752 253 744 332Q734 253 666 246Q734 237 744 162Z" fill="#fff8da"/>
+</svg>
